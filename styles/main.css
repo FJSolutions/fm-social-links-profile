@@ -1,6 +1,6 @@
 @font-face {
     font-family: Inter;
-    src: url(../assets/fonts/Inter-VariableFont.ttf);
+    src: url(/assets/fonts/Inter-VariableFont.ttf);
     font-weight: normal;
     font-style: normal;
 }
@@ -90,6 +90,11 @@ body {
 }
 
 .container .socials > button:hover {
+    color: var(--colour-grey-800);
+    background-color: var(--colour-green);
+    cursor: pointer;
+}
+.container .socials > button:focus {
     color: var(--colour-grey-800);
     background-color: var(--colour-green);
     cursor: pointer;

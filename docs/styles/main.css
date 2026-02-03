@@ -1,0 +1,107 @@
+@font-face {
+    font-family: Inter;
+    src: url(/assets/fonts/Inter-VariableFont.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    font-family: Inter, sans-serif;
+    box-sizing: border-box;
+    font-size: 14pt;
+
+    --colour-green: hsl(75, 94%, 57%);
+    --colour-white: hsl(0, 0%, 100%);
+    --colour-grey-700: hsl(0, 0%, 20%);
+    --colour-grey-800: hsl(0, 0%, 12%);
+    --colour-grey-900: hsl(0, 0%, 8%);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: var(--colour-grey-900);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background-color: var(--colour-grey-800);
+    padding: 1em 1.2em;
+    margin: 1.2em;
+    border-radius: 0.8em;
+    width: 350px;
+}
+
+.container .profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 1em 0 0 0;
+}
+
+.container .profile > img {
+    border-radius: 50%;
+    width: 30%;
+}
+
+.container .profile > h1 {
+    font-size: 1.2em;
+    color: var(--colour-white);
+    padding: 1.2em 0 0.3em 0;
+    margin: 0;
+}
+
+.container .profile .location {
+    font-size: 0.7em;
+    color: var(--colour-green);
+    margin: 0;
+    padding: 0 0 2.5em 0;
+}
+
+.container .profile .tagline {
+    font-size: 0.7em;
+    color: var(--colour-white);
+    margin: 0;
+    padding: 0 0 1.8em 0;
+}
+
+.container .socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container .socials > button {
+    font-family: Inter, sans-serif;
+    font-weight: bolder;
+    background-color: var(--colour-grey-700);
+    color: var(--colour-white);
+    width: 100%;
+    border: none;
+    border-radius: 0.6em;
+    margin: 0.6em 0;
+    padding: 1em;
+}
+
+.container .socials > button:hover {
+    color: var(--colour-grey-800);
+    background-color: var(--colour-green);
+    cursor: pointer;
+}
+.container .socials > button:focus {
+    color: var(--colour-grey-800);
+    background-color: var(--colour-green);
+    cursor: pointer;
+}
+
+@media screen and (width >= 375px) {
+    .container {
+        padding: 2em;
+    }
+}
